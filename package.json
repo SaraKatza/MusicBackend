@@ -1,0 +1,25 @@
+{
+  "name": "music",
+  "version": "1.0.0",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "tamar",
+  "license": "ISC",
+  "description": "10",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "express": "^5.1.0",
+    "joi": "^18.0.1",
+    "mongoose": "^8.18.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "12"
+  },
+  "keywords": [
+    "123"
+  ]
+}
